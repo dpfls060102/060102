@@ -1,416 +1,886 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans+KR:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans+KR:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
 
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 .container {
-    position: relative;
-    width: 100%;
-    height: 6900px;
-    margin: 0 auto;
+  position: relative;
+  width: 100%;
+  height: 6900px;
+  margin: 0 auto;
 }
 
 header {
-    position: fixed;
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 100%;
-    max-width: 1920px;
-    height: 80px;
-    padding: 0 60px 0 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    z-index: 100;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  padding: 0 60px 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  background: #0b1026;
 }
 
 header>.logo {
-    width: 140px;
-    height: 44px;
-    display: block;
-    background: url('./images/logo.png') 100% / cover no-repeat;
+  width: 130px;
+  height: 33px;
+  display: block;
+  background: url("./images/logo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .logo>a {
-    display: block;
-    width: 100%;
-    height: 100%;
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
-header>.navigation {}
-
 header>.navigation>ul {
-    max-width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    height: 100%;
-    width: auto;
-    gap: 32px;
-    list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 100%;
+  width: 100%;
+  gap: 32px;
+  list-style: none;
 }
 
 .navigation>ul>li {
-    color: #FFF;
-    text-align: center;
-    font-family: "Futura PT";
-    font-size: 30px;
-    font-style: normal;
-    font-weight: 300;
-    line-height: normal;
+  color: #fff;
+  text-align: center;
+  font-family: "Futura PT";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
 }
 
 li>a {
-    color: #fff;
-    text-decoration: none;
+  color: #fff;
+  text-decoration: none;
 }
 
 section {
-    position: relative;
-    width: 100%;
-    height: 1080px;
-    border: 1px solid red;
+  position: relative;
+  width: 100%;
+  height: 1080px;
 }
 
 .section1 {
-    background: linear-gradient(90deg, rgba(255, 131, 131, 0.20) 0%, rgba(96, 151, 255, 0.20) 100%), #0B1026;
+  background: url(./images/bg1.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .section1>.content {
-    width: 928px;
-    height: 928px;
-    background: url(./images/image1.png) no-repeat;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    filter: drop-shadow(20px 20px 10px rgba(0, 0, 0, 0.25));
+  width: 900px;
+  height: 900px;
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  filter: drop-shadow(20px 20px 10px rgba(11, 16, 38, 0.5));
+}
 
+.section1>.content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("./images/cd.png") center / cover no-repeat;
+  pointer-events: none;
+}
+
+/* ai 사용 애니메이션 */
+@media (prefers-reduced-motion: no-preference) {
+  .section1>.content {
+    animation: hero-rise-in 700ms ease-out 0.5s backwards;
+  }
+
+  .section1>.content::before {
+    animation: cd-spin 30s linear infinite;
+  }
+
+  @keyframes hero-rise-in {
+    from {
+      opacity: 0;
+      transform: translate(-50%, 64px) scale(0.96);
+    }
+  }
+
+  @keyframes cd-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
 }
 
 .section1>.content>p {
-    color: #FFF;
-    text-align: center;
-    font-family: "Cormorant Garamond";
-    font-size: 40px;
-    font-style: italic;
-    font-weight: 400;
-    line-height: normal;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+  color: #FFF;
+  text-align: center;
+  font-family: "Cormorant Garamond";
+  font-size: 48px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: normal;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
 .section1>.content>.circle {
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    background-color: black;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    border: 1pxs solid red;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background-color: #0B1026;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
-
 .section2 {
-    background: #0B1026;
+  background: #0b1026;
 }
 
 .section2>p {
-    text-align: center;
-    padding-top: 56px;
-    padding-bottom: 32px;
-    color: #FFF;
-    text-align: center;
-    font-family: "Cormorant Garamond";
-    font-size: 30px;
-    font-style: italic;
-    font-weight: 400;
-    line-height: normal;
+  width: 612px;
+  height: 60px;
+  color: #FFF;
+  text-align: center;
+  font-family: "Cormorant Garamond";
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: normal;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.30);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 60px;
 }
 
 .section2>.content {
-    display: grid;
-    grid-template-columns: repeat(2, 296px);
-    grid-template-rows: repeat(2, 440px);
-    column-gap: 20px;
-    row-gap: 20px;
-    justify-content: center;
-    align-content: center;
+  display: grid;
+  grid-template-columns: repeat(2, 296px);
+  grid-template-rows: repeat(2, 440px);
+  column-gap: 20px;
+  row-gap: 20px;
+  justify-content: center;
+  align-content: center;
 }
 
 .section2 .content>article {
-    position: relative;
-    width: 296px;
-    height: 440px;
+  position: relative;
+  width: 296px;
+  height: 440px;
 }
 
 .section2 .backgrounds {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    z-index: 1;
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  z-index: 1;
 }
 
 .section2 .background1 {
-    background: linear-gradient(180deg, #4177FF 0%, #A8F6FF 100%);
+  background: linear-gradient(180deg, #4177ff 0%, #a8f6ff 100%);
 }
 
 .section2 .background2 {
-    background: linear-gradient(180deg, #FF683A 0%, #FFE44D 100%);
+  background: linear-gradient(180deg, #ff683a 0%, #ffe44d 100%);
 }
 
 .section2 .background3 {
-    background: linear-gradient(180deg, #FFE0F3 0%, #AC68FF 100%);
+  background: linear-gradient(180deg, #ffe0f3 0%, #ac68ff 100%);
 }
 
 .section2 .background4 {
-    background: linear-gradient(180deg, #5AED17 0%, #A29428 100%);
+  background: linear-gradient(180deg, #5aed17 0%, #a29428 100%);
 }
 
 .section2 .circles {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 138px;
-    height: 138px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 138px;
+  height: 138px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-    color: #000;
-    font-family: "Futura PT";
-    font-size: 40px;
-    font-style: normal;
-    font-weight: 300;
-    line-height: normal;
+  color: #000;
+  font-family: "Futura PT";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
 
-    z-index: 2;
+  z-index: 2;
 }
 
 .section2 .item1 .circles,
 .section2 .item3 .circles {
-    left: -320px;
+  left: -310px;
 }
 
 .section2 .item2 .circles,
 .section2 .item4 .circles {
-    right: -320px;
+  right: -310px;
 }
 
 .section2 .circle1 {
-    background-color: #80DDFF;
+  background-color: #80ddff;
 }
 
 .section2 .circle2 {
-    background-color: #FF9980;
+  background-color: #ff9980;
 }
 
 .section2 .circle3 {
-    background-color: #FFBEFB;
+  background-color: #ffbefb;
 }
 
 .section2 .circle4 {
-    background-color: #BBFF80;
+  background-color: #bbff80;
 }
 
 .section2 .circles::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: -1;
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  z-index: -1;
 }
 
 .section2 .circle1::after {
-    background: radial-gradient(50% 50% at 50% 50%, rgba(181, 255, 223, 0.64) 0%, rgba(32, 23, 70, 0.00) 100%);
+  background: radial-gradient(50% 50% at 50% 50%,
+      rgba(181, 255, 223, 0.64) 0%,
+      rgba(32, 23, 70, 0) 100%);
 }
 
 .section2 .circle2::after {
-    background: radial-gradient(50% 50% at 50% 50%, rgba(255, 98, 98, 0.64) 0%, rgba(32, 23, 70, 0.00) 100%);
+  background: radial-gradient(50% 50% at 50% 50%,
+      rgba(255, 98, 98, 0.64) 0%,
+      rgba(32, 23, 70, 0) 100%);
 }
 
 .section2 .circle3::after {
-    background: radial-gradient(50% 50% at 50% 50%, rgba(255, 167, 202, 0.64) 0%, rgba(32, 23, 70, 0.00) 100%);
+  background: radial-gradient(50% 50% at 50% 50%,
+      rgba(255, 167, 202, 0.64) 0%,
+      rgba(32, 23, 70, 0) 100%);
 }
 
 .section2 .circle4::after {
-    background: radial-gradient(50% 50% at 50% 50%, rgba(204, 255, 152, 0.64) 0%, rgba(32, 23, 70, 0.00) 100%);
+  background: radial-gradient(50% 50% at 50% 50%,
+      rgba(204, 255, 152, 0.64) 0%,
+      rgba(32, 23, 70, 0) 100%);
 }
 
 .section2 .characters {
-    position: absolute;
-    top: 0;
-    z-index: 3;
-    pointer-events: none;
-    background-repeat: no-repeat;
-    background-size: contain;
-    background-position: center bottom;
+  position: absolute;
+  cursor: pointer;
+  pointer-events: auto;
+  top: 0;
+  z-index: 3;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
 }
 
 .section2 .character1 {
-    width: 420px;
-    height: 440px;
-    right: 0;
-    background-image: url('./images/water.png');
+  width: 420px;
+  height: 440px;
+  right: 0;
+  background-image: url("./images/water.png");
 }
 
 .section2 .character3 {
-    width: 396px;
-    height: 440px;
-    right: 0;
-    background-image: url('./images/air.png');
+  width: 396px;
+  height: 440px;
+  right: 0;
+  background-image: url("./images/air.png");
 }
 
 .section2 .character2 {
-    width: 469px;
-    height: 440px;
-    left: 0;
-    background-image: url('./images/fire.png');
+  width: 469px;
+  height: 440px;
+  left: 0;
+  background-image: url("./images/fire.png");
 }
 
 .section2 .character4 {
-    width: 357px;
-    height: 535px;
-    top: -40px;
-    left: 0;
-    background-image: url('./images/earth.png');
+  width: 357px;
+  height: 535px;
+  left: 0;
+  top: -40px;
+  background-image: url("./images/earth.png");
+}
+
+.section2 .panel-state {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.section2 .content>div {
+  width: 1564px;
+  height: 900px;
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 40px;
+  overflow: clip;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+  z-index: 4;
+}
+
+.section2 .panel-dismiss {
+  display: none;
+  position: fixed;
+  inset: 0;
+  cursor: pointer;
+  z-index: 4;
+}
+
+.section2 #panel-none:not(:checked)~.content>.panel-dismiss {
+  display: block;
+}
+
+.section2 .content>div .name {
+  color: #FFF;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: "Cormorant Garamond";
+  font-size: 80px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  position: absolute;
 }
 
 
+.section2 .content>div p {
+  color: #FFF;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: "Futura PT";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  position: absolute;
+}
+
+.section2 .content>div .character {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 856px;
+  height: 898px;
+  position: absolute;
+}
+
+.section2 .panel1 {
+  background: linear-gradient(180deg, #4177FF 0%, #A8F6FF 100%);
+}
+
+.section2 .panel2 {
+  background: linear-gradient(180deg, #FF683A 0%, #FFE44D 100%);
+}
+
+.section2 .panel3 {
+  background: linear-gradient(180deg, #FFE0F3 0%, #AC68FF 100%);
+}
+
+.section2 .panel4 {
+  background: linear-gradient(180deg, #5AED17 0%, #A29428 100%);
+}
+
+.section2 .panel1 .name {
+  top: 200px;
+  left: 160px;
+}
+
+.section2 .panel2 .name {
+  top: 140px;
+  left: 790px;
+}
+
+.section2 .panel3 .name {
+  top: 246px;
+  left: 160px;
+}
+
+.section2 .panel4 .name {
+  top: 290px;
+  left: 790px;
+}
+
+.section2 .panel1 p {
+  top: 370px;
+  left: 160px;
+}
+
+.section2 .panel2 p {
+  top: 310px;
+  left: 790px;
+}
+
+.section2 .panel3 p {
+  top: 400px;
+  left: 160px;
+}
+
+.section2 .panel4 p {
+  top: 450px;
+  left: 790px;
+}
+
+.section2 .panel1 .character {
+  background-image: url("./images/water.png");
+  right: 0;
+  bottom: 0;
+}
+
+.section2 .panel2 .character {
+  background-image: url("./images/fire.png");
+  left: 0;
+  top: 0;
+}
+
+.section2 .panel3 .character {
+  background-image: url("./images/air.png");
+  right: 0;
+  top: 0;
+}
+
+
+.section2 .panel4 .character {
+  background-image: url("./images/earth.png");
+  left: 0;
+  top: 0;
+}
+
+.section2 #open-water:checked~.content>.panel1,
+.section2 #open-fire:checked~.content>.panel2,
+.section2 #open-air:checked~.content>.panel3,
+.section2 #open-earth:checked~.content>.panel4 {
+  opacity: 1;
+  pointer-events: auto;
+}
+
 .section3 {
-    background: linear-gradient(180deg, #0B1026 0%, #281A51 100%);
+  height: 6140px;
+  background: linear-gradient(180deg, #0B1026 0%, #281A51 49.52%, #0B1026 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .section3 .next {
-    width: 80px;
-    height: 80px;
-    margin: 80px auto 100px;
-    border-radius: 50%;
-    background-color: rgba(255, 255, 255, 0.1);
-    color: #ffffff;
-    font-size: 28px;
-    line-height: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin: 12px 0 93px;
+  border-radius: 50%;
+  background: url("./images/next.png");
 }
 
-.section3>p {
-    color: #FFF;
-    text-align: center;
-    font-family: "Cormorant Garamond";
-    font-size: 30px;
-    font-style: italic;
-    font-weight: 400;
-    line-height: normal;
-    margin-bottom: 34px;
+/* ai 이용한 애니메이션 */
+@media (prefers-reduced-motion: no-preference) {
+  .section3 .next {
+    animation: next-bob 0.7s ease-in-out infinite alternate;
+  }
+
+  @keyframes next-bob {
+    to {
+      transform: translateY(12px);
+    }
+  }
 }
 
-.section3 .content {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
+.section3 .content1 {
+  width: 1564px;
+  height: 948px;
+  border-radius: 60px;
+  background: rgba(255, 255, 255, 0.30);
+  display: grid;
+  grid-template-columns: 148px 900px;
+  grid-template-rows: 100px repeat(4, 148px);
+  row-gap: 40px;
+  column-gap: 45px;
+  align-items: center;
+  justify-content: center;
 }
 
-.section3 article {
-    position: relative;
-    width: 455px;
-    height: 645px;
-    border-radius: 28px;
-    overflow: hidden;
+.section3 .content1>p {
+  color: #fff;
+  text-align: center;
+  font-family: "Cormorant Garamond";
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+  grid-column: span 2;
+  align-self: end;
+  margin-bottom: 10px;
+}
+
+.section3 .content1>.icons {
+  width: 148px;
+  height: 148px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.icon1 {
+  background: url("./images/icon_water.png");
+}
+
+.icon2 {
+  background: url("./images/icon_fire.png");
+}
+
+.icon3 {
+  background: url("./images/icon_air.png");
+}
+
+.icon4 {
+  background: url("./images/icon_earth.png");
+}
+
+.section3 .content1>.texts {
+  width: 900px;
+  height: 148px;
+  color: #FFF;
+  text-align: center;
+  font-family: "Futura PT";
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+  padding: 40px 60px;
+  background: rgba(255, 255, 255, 0.30);
+}
+
+.section3 .content2 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 200px;
+}
+
+.section3 .content2 article {
+  position: relative;
+  width: 455px;
+  height: 645px;
+  border-radius: 28px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.section3 .content2 article::after {
+  opacity: 0;
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 240px;
+  background: linear-gradient(180deg,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 0.85) 100%);
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.5s ease, transform 0.5s ease;
 }
 
 .section3 .bgs {
-    width: 100%;
-    height: 100%;
-    filter: blur(50px);
-    position: absolute;
+  width: 100%;
+  height: 100%;
+  filter: blur(50px);
+  position: absolute;
+  transition: filter 0.3s ease;
 }
 
-.section3 article .bg1 {
-    background: url('./images/fire_card.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+.section3 .content2 article p.name {
+  opacity: 0;
+  color: #fff;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: "Futura PT";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  position: absolute;
+  bottom: 42px;
+  width: 100%;
+  text-align: center;
+
+  transition: opacity 0.3s ease;
+  z-index: 3;
 }
 
-.section3 article .bg2 {
-    background: url('./images/water_card.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+.section3 .content2 article:hover::after {
+  opacity: 1;
 }
 
-.section3 article .bg3 {
-    background: url('./images/air_card.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+.section3 .content2 article:hover .bgs {
+  filter: blur(0);
 }
 
-.section3 article .bg4 {
-    background: url('./images/earth_card.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+.section3 .content2 article:hover p {
+  opacity: 0;
 }
 
-.section3 article p.title {
-    color: #FFF;
-    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
-    font-family: "Futura PT";
-    font-size: 48px;
-    font-style: normal;
-    font-weight: 600;
-    line-height: normal;
-    text-align: center;
-    margin-top: 50px;
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+.section3 .content2 article:hover p.name {
+  opacity: 1;
 }
 
-.section3 article p:last-child {
-    width: 100%;
-    color: #000;
-    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
-    font-family: "Cormorant Garamond";
-    font-size: 48px;
-    font-style: italic;
-    font-weight: 400;
-    line-height: normal;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
+.section3 .content2 article .bg1 {
+  background: url("./images/fire_card.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
-.section3 article.item2>p {
-    color: #fff;
+.section3 .content2 article .bg2 {
+  background: url("./images/water_card.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
-.section3 article.item4>p {
-    color: #fff;
+.section3 .content2 article .bg3 {
+  background: url("./images/air_card.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
+.section3 .content2 article .bg4 {
+  background: url("./images/earth_card.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
 
-.section4 {
-    height: 3660px;
-    background: url('./images/story_bg.png') bottom / contain no-repeat, linear-gradient(180deg, #0B1026 0%, #281A51 100%);
+.section3 .content2 article p.title {
+  color: #fff;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: "Futura PT";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-align: center;
+  margin-top: 50px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section3 .content2 article p:last-child {
+  width: 100%;
+  color: #000;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: "Cormorant Garamond";
+  font-size: 48px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.section3 .content2 article.item2>p {
+  color: #fff;
+}
+
+.section3 .content2 article.item4>p {
+  color: #fff;
+}
+
+.section3 .logoBg {
+  width: 800px;
+  height: 800px;
+  background: url("./images/effect1.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.logoBg .logo {
+  width: 614px;
+  height: 193px;
+  background: url("./images/logo_big.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  top: 240px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logoBg p {
+  color: #FFF;
+  text-align: center;
+  font-family: "Futura PT";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  position: relative;
+  top: 290px;
+}
+
+.content3 {
+  width: 100%;
+  height: 1245px;
+  display: grid;
+  grid-template-columns: repeat(2, 772px);
+  grid-template-rows: repeat(5, 225px);
+  column-gap: 20px;
+  row-gap: 30px;
+  justify-content: center;
+}
+
+.content3 article {
+  position: relative;
+  width: 772px;
+  height: 480px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 50px;
+}
+
+.content3 article::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50px;
+  background: rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  z-index: 1;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.content3 article:hover::after {
+  opacity: 1;
+}
+
+.content3 article:hover p {
+  opacity: 1;
+}
+
+.content3 .item1 {
+  grid-column: 1 / 2;
+  grid-row: 1 / span 2;
+  background: url('./images/story1.png');
+}
+
+.content3 .item2 {
+  grid-column: 2 / 3;
+  grid-row: 2 / span 2;
+  background: url('./images/story2.png');
+}
+
+.content3 .item3 {
+  grid-column: 1 / 2;
+  grid-row: 3 / span 2;
+  background: url('./images/story3.png');
+}
+
+.content3 .item4 {
+  grid-column: 2 / 3;
+  grid-row: 4 / span 2;
+  background: url('./images/story4.png');
+}
+
+.content3 article p {
+  opacity: 0;
+  color: #FFF;
+  text-align: center;
+  font-family: "Cormorant Garamond";
+  font-size: 40px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: normal;
+  font-weight: 300;
+  line-height: normal;
+  z-index: 2;
+}
+
+.storyText {
+  color: #FFF;
+  text-align: center;
+  font-family: "Cormorant Garamond";
+  font-size: 40px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 260px;
+}
+
+.storyCard {
+  width: 920px;
+  height: 1380px;
+  background: url('./images/story5.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  margin-top: 72px;
+  z-index: 2;
+}
+
+.storyBg {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 1032px;
+  background: url('./images/bg2.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  z-index: 1;
 }
