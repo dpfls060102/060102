@@ -13,8 +13,8 @@
 <body>
   <div class="container">
     <header>
-      <div class="logo"><a href="#main"></a></div>
-      <nav class="navigation">
+      <div class="logo bg-contain"><a href="#main"></a></div>
+      <nav class="navigation font-futura">
         <ul>
           <li class="item1"><a href="#main">MAIN</a></li>
           <li class="item2"><a href="#element">ELEMENT</a></li>
@@ -23,14 +23,14 @@
         </ul>
       </nav>
     </header>
-    <section class="section1" id="main">
+    <section class="section1 bg-cover" id="main">
       <div class="content">
         <div class="circle"></div>
-        <p>“WE COME FROM<br />DIFFERENT WORLDS.”</p>
+        <p class="font-cormorant">“WE COME FROM<br />DIFFERENT WORLDS.”</p>
       </div>
     </section>
     <section class="section2" id="element">
-      <p>CHOOSE THE ELEMENT WITHIN YOU!</p>
+      <p class="flex-center bg-glass font-cormorant">CHOOSE THE ELEMENT WITHIN YOU!</p>
       <input class="panel-state" type="radio" name="character-panel" id="panel-none"
         aria-label="Close character details" checked>
       <input class="panel-state" type="radio" name="character-panel" id="open-water" aria-label="Wade Ripple">
@@ -39,28 +39,28 @@
       <input class="panel-state" type="radio" name="character-panel" id="open-earth" aria-label="Clod">
       <div class="content">
         <article class="item1">
-          <div class="circles circle1">WATER</div>
-          <label class="backgrounds background1" for="open-water"></label>
-          <label class="characters character1" for="open-water"></label>
+          <div class="circles circle1 flex-center font-futura">WATER</div>
+          <label class="backgrounds gradient-water" for="open-water"></label>
+          <label class="characters character1 portrait-water bg-contain" for="open-water"></label>
         </article>
         <article class="item2">
-          <label class="backgrounds background2" for="open-fire"></label>
-          <label class="characters character2" for="open-fire"></label>
-          <div class="circles circle2">FIRE</div>
+          <label class="backgrounds gradient-fire" for="open-fire"></label>
+          <label class="characters character2 portrait-fire bg-contain" for="open-fire"></label>
+          <div class="circles circle2 flex-center font-futura">FIRE</div>
         </article>
         <article class="item3">
-          <div class="circles circle3">AIR</div>
-          <label class="backgrounds background3" for="open-air"></label>
-          <label class="characters character3" for="open-air"></label>
+          <div class="circles circle3 flex-center font-futura">AIR</div>
+          <label class="backgrounds gradient-air" for="open-air"></label>
+          <label class="characters character3 portrait-air bg-contain" for="open-air"></label>
         </article>
         <article class="item4">
-          <label class="backgrounds background4" for="open-earth"></label>
-          <label class="characters character4" for="open-earth"></label>
-          <div class="circles circle4">EARTH</div>
+          <label class="backgrounds gradient-earth" for="open-earth"></label>
+          <label class="characters character4 portrait-earth bg-contain" for="open-earth"></label>
+          <div class="circles circle4 flex-center font-futura">EARTH</div>
         </article>
         <label class="panel-dismiss" for="panel-none"></label>
-        <div class="panel1">
-          <p class="name">Wade Ripple</p>
+        <div class="panel1 gradient-water font-futura text-shadow">
+          <p class="name font-cormorant">Wade Ripple</p>
           <p>Wade Ripple is transparent… and not only<br>
             because he’s a Water element. He’s also<br>
             emotionally transparent – an open book, observant,<br>
@@ -69,10 +69,10 @@
             temperature Wade can’t help but wonder about a future<br>
             that may seem impossible on the surface. Can these two<br>
             opposites form a bond that transcends their differences?</p>
-          <div class="character"></div>
+          <div class="character portrait-water bg-cover"></div>
         </div>
-        <div class="panel2">
-          <p class="name">Ember Lumen</p>
+        <div class="panel2 gradient-fire font-futura text-shadow">
+          <p class="name font-cormorant">Ember Lumen</p>
           <p>Ember Lumen is fiery… and not just because<br>
             she’s a Fire element. She’s tough, quick-witted,<br>
             smart, and a bit hot-headed. But, as the only<br>
@@ -84,80 +84,80 @@
             whose different perspective on life prompts<br>
             Ember to ask some burning questions about<br>
             her place in the world.</p>
-          <div class="character"></div>
+          <div class="character portrait-fire bg-cover"></div>
         </div>
-        <div class="panel3">
-          <p class="name">Gale</p>
+        <div class="panel3 gradient-air font-futura text-shadow">
+          <p class="name font-cormorant">Gale</p>
           <p>Gale is a Wind element with a big personality,<br>
             a lot of bluster and strong opinions.<br>
             As Wade’s boss, she’s no-nonsense for sure.<br>
             But beneath it all, she’s got a strong sense of<br>
             what’s fair – teamwork and community are<br>
             what’s most important to her.</p>
-          <div class="character"></div>
+          <div class="character portrait-air bg-cover"></div>
         </div>
-        <div class="panel4">
-          <p class="name">Clod</p>
+        <div class="panel4 gradient-earth font-futura text-shadow">
+          <p class="name font-cormorant">Clod</p>
           <p>Clod is a romantic, young Earth kid who<br>
             looks up to Ember. He’s street smart<br>
             but is also caring, genuine, has a gentle heart,<br>
             and is always throwing corny lines Ember’s way.</p>
-          <div class="character"></div>
+          <div class="character portrait-earth bg-cover"></div>
         </div>
       </div>
     </section>
     <section class="section3">
       <div class="next" id="story"></div>
-      <div class="content1">
-        <p>WHICH ELEMENT WILL YOU LIVE IN?</p>
-        <div class="icons icon1"></div>
-        <div class="texts text1">Water represents emotions, empathy, and adaptability. Gentle yet powerful,
+      <div class="content1 padding-bottom bg-glass font-futura">
+        <p class="font-cormorant">WHICH ELEMENT WILL YOU LIVE IN?</p>
+        <div class="icons icon1 bg-cover"></div>
+        <div class="texts text1 bg-glass">Water represents emotions, empathy, and adaptability. Gentle yet powerful,
           <br>it flows through change and connects with others through compassion.
         </div>
-        <div class="icons icon2"></div>
-        <div class="texts text2">Fire represents passion, energy, and determination. Bold and strong-willed,
+        <div class="icons icon2 bg-cover"></div>
+        <div class="texts text2 bg-glass">Fire represents passion, energy, and determination. Bold and strong-willed,
           <br>it shines with confidence and inspires others with its warmth and courage.
         </div>
-        <div class="icons icon3"></div>
-        <div class="texts text3">Air represents freedom and optimism. Lighthearted and energetic, air elements
+        <div class="icons icon3 bg-cover"></div>
+        <div class="texts text3 bg-glass">Air represents freedom and optimism. Lighthearted and energetic, air elements
           embrace new experiences and bring joy and positive energy wherever they go.</div>
-        <div class="icons icon4"></div>
-        <div class="texts text4">Earth represents nature, growth, and kindness. Gentle and caring, have a playful
+        <div class="icons icon4 bg-cover"></div>
+        <div class="texts text4 bg-glass">Earth represents nature, growth, and kindness. Gentle and caring, have a playful
           spirit and a genuine heart, bringing life and warmth to the world around them.</div>
       </div>
-      <div class="content2">
+      <div class="content2 font-futura text-shadow">
         <article class="item1">
           <input class="quiz-toggle" type="checkbox" aria-label="Reveal card 1">
-          <div class="bgs bg1"></div>
+          <div class="bgs bg1 bg-cover"></div>
           <p class="title">WHO?</p>
           <p class="name">FIRE ELEMENT</p>
-          <p>“Feel the heat!”</p>
+          <p class="font-cormorant">“Feel the heat!”</p>
         </article>
         <article class="item2">
           <input class="quiz-toggle" type="checkbox" aria-label="Reveal card 2">
-          <div class="bgs bg2"></div>
+          <div class="bgs bg2 bg-cover"></div>
           <p class="title">WHO?</p>
           <p class="name">WATER ELEMENT</p>
-          <p>“Going with the flow?”</p>
+          <p class="font-cormorant">“Going with the flow?”</p>
         </article>
         <article class="item3">
           <input class="quiz-toggle" type="checkbox" aria-label="Reveal card 3">
-          <div class="bgs bg3"></div>
+          <div class="bgs bg3 bg-cover"></div>
           <p class="title">WHO?</p>
           <p class="name">AIR ELEMENT</p>
-          <p>“Catch me if you can!”</p>
+          <p class="font-cormorant">“Catch me if you can!”</p>
         </article>
         <article class="item4">
           <input class="quiz-toggle" type="checkbox" aria-label="Reveal card 4">
-          <div class="bgs bg4"></div>
+          <div class="bgs bg4 bg-cover"></div>
           <p class="title">WHO?</p>
           <p class="name">EARTH ELEMENT</p>
-          <p>“Look what I grew”</p>
+          <p class="font-cormorant">“Look what I grew”</p>
         </article>
       </div>
-      <div class="logo-bg" id="scene">
-        <div class="logo"></div>
-        <p>
+      <div class="logo-bg bg-cover" id="scene">
+        <div class="logo bg-contain"></div>
+        <p class="font-futura">
           Set in Element City, where Fire-, Water-, Earth- and Air-residents
           live<br>
           together Elemental introduces Ember, a tough, quick-witted and
@@ -166,35 +166,35 @@
           world they live in..
         </p>
       </div>
-      <div class="content3">
-        <article class="item1" tabindex="0">
+      <div class="content3 font-cormorant">
+        <article class="item1 flex-center bg-cover" tabindex="0">
           <p>
             “You don’t have forever to say<br>
             what you need to say.”
           </p>
         </article>
-        <article class="item2" tabindex="0">
+        <article class="item2 flex-center bg-cover" tabindex="0">
           <p>
             “The only way to repay a sacrifice so big<br>is by sacrificing your life,
             too.”
           </p>
         </article>
-        <article class="item3" tabindex="0">
+        <article class="item3 flex-center bg-cover" tabindex="0">
           <p>
             “When I met you I thought I was drowning.<br>But that light inside you
             has made me feel so alive.<br>And all I want now is to be near it.”
           </p>
         </article>
-        <article class="item4" tabindex="0">
+        <article class="item4 flex-center bg-cover" tabindex="0">
           <p>
             “There are a million reasons why this can’t work. A million nos.<br>But
             there’s also one yes. We touched.”
           </p>
         </article>
       </div>
-      <p class="story-text">“WE ARE DIFFERENT. BUT WE BELONG TOGETHER.”</p>
-      <div class="story-card"></div>
-      <div class="story-bg"></div>
+      <p class="story-text font-cormorant">“WE ARE DIFFERENT. BUT WE BELONG TOGETHER.”</p>
+      <div class="story-card bg-cover"></div>
+      <div class="story-bg bg-cover"></div>
     </section>
   </div>
 </body>

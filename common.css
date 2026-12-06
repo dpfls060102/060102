@@ -22,46 +22,74 @@ section {
   height: 1080px;
 }
 
-.navigation>ul>li,
-.section2 .circles,
-.section2 .content>div p,
-.section3 .content1>.texts,
-.section3 .content2 article p,
-.logoBg p {
+.font-futura {
   font-family: "Futura PT";
 }
 
-.section1>.content>p,
-.section2>p,
-.section2 .content>div .name,
-.section3 .content1>p,
-.section3 .content2 article p:last-child,
-.content3 article p,
-.storyText {
+.font-cormorant {
   font-family: "Cormorant Garamond";
 }
 
-.section2 .content>div p,
-.section3 .content2 article p {
+.text-shadow {
   text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
-.logo,
-.section1,
-.section2 .characters,
-.section2 .character,
-.section3 .icons,
-.section3 .bgs,
-.logoBg,
-.content3 article,
-.storyCard,
-.storyBg {
+.bg-cover,
+.bg-contain {
   background-repeat: no-repeat;
   background-position: center;
+}
+
+.bg-cover {
   background-size: cover;
 }
 
-.logo,
-.section2 .characters {
+.bg-contain {
   background-size: contain;
+}
+
+.padding-bottom {
+  padding-bottom: 100px;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-glass {
+  background-color: rgba(255, 255, 255, 0.30);
+}
+
+.gradient-water {
+  background-image: linear-gradient(180deg, #4177ff 0%, #a8f6ff 100%);
+}
+
+.gradient-fire {
+  background-image: linear-gradient(180deg, #ff683a 0%, #ffe44d 100%);
+}
+
+.gradient-air {
+  background-image: linear-gradient(180deg, #ffe0f3 0%, #ac68ff 100%);
+}
+
+.gradient-earth {
+  background-image: linear-gradient(180deg, #5aed17 0%, #a29428 100%);
+}
+
+.portrait-water {
+  background-image: url("./images/water.png");
+}
+
+.portrait-fire {
+  background-image: url("./images/fire.png");
+}
+
+.portrait-air {
+  background-image: url("./images/air.png");
+}
+
+.portrait-earth {
+  background-image: url("./images/earth.png");
 }

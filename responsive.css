@@ -297,7 +297,7 @@
     opacity: 0;
   }
 
-  .section3 .logoBg {
+  .section3 .logo-bg {
     width: 100%;
     height: 280px;
     padding-top: 98px;
@@ -305,7 +305,7 @@
     background-position: center 40px;
   }
 
-  .logoBg .logo {
+  .logo-bg .logo {
     width: 75%;
     max-width: 200px;
     height: 63px;
@@ -315,7 +315,7 @@
     margin: 0 auto 10px;
   }
 
-  .logoBg p {
+  .logo-bg p {
     max-width: 280px;
     top: 0;
     margin: 0 auto;
@@ -365,14 +365,14 @@
     line-height: 10px;
   }
 
-  .storyText {
+  .story-text {
     width: 100%;
     margin-top: 72px;
     font-size: 14px;
     font-weight: 400;
   }
 
-  .storyCard {
+  .story-card {
     width: 53vw;
     height: 79vw;
     margin-top: 36px;
@@ -380,7 +380,7 @@
     border-radius: 28px;
   }
 
-  .storyBg {
+  .story-bg {
     left: 0;
     height: 180px;
     pointer-events: none;
