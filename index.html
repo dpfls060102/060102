@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="stylesheet" href="common.css" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="responsive.css" />
@@ -37,29 +37,29 @@
       <input class="panel-state" type="radio" name="character-panel" id="open-fire" aria-label="Ember Lumen">
       <input class="panel-state" type="radio" name="character-panel" id="open-air" aria-label="Gale">
       <input class="panel-state" type="radio" name="character-panel" id="open-earth" aria-label="Clod">
-      <div class="content">
+      <div class="content font-futura">
         <article class="item1">
-          <div class="circles circle1 flex-center font-futura">WATER</div>
+          <div class="circles circle1 flex-center">WATER</div>
           <label class="backgrounds gradient-water" for="open-water"></label>
           <label class="characters character1 portrait-water bg-contain" for="open-water"></label>
         </article>
         <article class="item2">
           <label class="backgrounds gradient-fire" for="open-fire"></label>
           <label class="characters character2 portrait-fire bg-contain" for="open-fire"></label>
-          <div class="circles circle2 flex-center font-futura">FIRE</div>
+          <div class="circles circle2 flex-center">FIRE</div>
         </article>
         <article class="item3">
-          <div class="circles circle3 flex-center font-futura">AIR</div>
+          <div class="circles circle3 flex-center">AIR</div>
           <label class="backgrounds gradient-air" for="open-air"></label>
           <label class="characters character3 portrait-air bg-contain" for="open-air"></label>
         </article>
         <article class="item4">
           <label class="backgrounds gradient-earth" for="open-earth"></label>
           <label class="characters character4 portrait-earth bg-contain" for="open-earth"></label>
-          <div class="circles circle4 flex-center font-futura">EARTH</div>
+          <div class="circles circle4 flex-center">EARTH</div>
         </article>
         <label class="panel-dismiss" for="panel-none"></label>
-        <div class="panel1 gradient-water font-futura text-shadow">
+        <div class="panel1 gradient-water text-shadow">
           <p class="name font-cormorant">Wade Ripple</p>
           <p>Wade Ripple is transparent… and not only<br>
             because he’s a Water element. He’s also<br>
@@ -71,7 +71,7 @@
             opposites form a bond that transcends their differences?</p>
           <div class="character portrait-water bg-cover"></div>
         </div>
-        <div class="panel2 gradient-fire font-futura text-shadow">
+        <div class="panel2 gradient-fire text-shadow">
           <p class="name font-cormorant">Ember Lumen</p>
           <p>Ember Lumen is fiery… and not just because<br>
             she’s a Fire element. She’s tough, quick-witted,<br>
@@ -86,7 +86,7 @@
             her place in the world.</p>
           <div class="character portrait-fire bg-cover"></div>
         </div>
-        <div class="panel3 gradient-air font-futura text-shadow">
+        <div class="panel3 gradient-air text-shadow">
           <p class="name font-cormorant">Gale</p>
           <p>Gale is a Wind element with a big personality,<br>
             a lot of bluster and strong opinions.<br>
@@ -96,7 +96,7 @@
             what’s most important to her.</p>
           <div class="character portrait-air bg-cover"></div>
         </div>
-        <div class="panel4 gradient-earth font-futura text-shadow">
+        <div class="panel4 gradient-earth text-shadow">
           <p class="name font-cormorant">Clod</p>
           <p>Clod is a romantic, young Earth kid who<br>
             looks up to Ember. He’s street smart<br>
@@ -110,22 +110,31 @@
       <div class="next" id="story"></div>
       <div class="content1 padding-bottom bg-glass font-futura">
         <p class="font-cormorant">WHICH ELEMENT WILL YOU LIVE IN?</p>
-        <div class="icons icon1 bg-cover"></div>
-        <div class="texts text1 bg-glass">Water represents emotions, empathy, and adaptability. Gentle yet powerful,
-          <br>it flows through change and connects with others through compassion.
+        <div class="element-row flex-center">
+          <div class="icons icon1 bg-cover"></div>
+          <div class="texts text1 bg-glass">Water represents emotions, empathy, and adaptability. Gentle yet powerful,
+            <br>it flows through change and connects with others through compassion.
+          </div>
         </div>
-        <div class="icons icon2 bg-cover"></div>
-        <div class="texts text2 bg-glass">Fire represents passion, energy, and determination. Bold and strong-willed,
-          <br>it shines with confidence and inspires others with its warmth and courage.
+        <div class="element-row flex-center">
+          <div class="icons icon2 bg-cover"></div>
+          <div class="texts text2 bg-glass">Fire represents passion, energy, and determination. Bold and strong-willed,
+            <br>it shines with confidence and inspires others with its warmth and courage.
+          </div>
         </div>
-        <div class="icons icon3 bg-cover"></div>
-        <div class="texts text3 bg-glass">Air represents freedom and optimism. Lighthearted and energetic, air elements
-          embrace new experiences and bring joy and positive energy wherever they go.</div>
-        <div class="icons icon4 bg-cover"></div>
-        <div class="texts text4 bg-glass">Earth represents nature, growth, and kindness. Gentle and caring, have a playful
-          spirit and a genuine heart, bringing life and warmth to the world around them.</div>
+        <div class="element-row flex-center">
+          <div class="icons icon3 bg-cover"></div>
+          <div class="texts text3 bg-glass">Air represents freedom and optimism. Lighthearted and energetic, air elements
+            embrace new experiences and bring joy and positive energy wherever they go.</div>
+        </div>
+        <div class="element-row flex-center">
+          <div class="icons icon4 bg-cover"></div>
+          <div class="texts text4 bg-glass">Earth represents nature, growth, and kindness. Gentle and caring, have a
+            playful
+            spirit and a genuine heart, bringing life and warmth to the world around them.</div>
+        </div>
       </div>
-      <div class="content2 font-futura text-shadow">
+      <div class="content2 flex-center font-futura text-shadow">
         <article class="item1">
           <input class="quiz-toggle" type="checkbox" aria-label="Reveal card 1">
           <div class="bgs bg1 bg-cover"></div>
